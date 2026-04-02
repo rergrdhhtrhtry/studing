@@ -1,0 +1,23 @@
+{
+  "name": "潮汕民俗节庆日历",
+  "version": "1.0.0",
+  "description": "潮汕地区民俗节庆日历系统",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Building...'",
+    "start": "python -m http.server 8000 --bind 0.0.0.0"
+  },
+  "keywords": [
+    "潮汕",
+    "民俗",
+    "日历",
+    "节日"
+  ],
+  "author": "潮汕文化爱好者",
+  "license": "MIT",
+  "devDependencies": {
+    "@capacitor/cli": "^4.0.0",
+    "@capacitor/core": "^4.0.0",
+    "@capacitor/android": "^4.0.0"
+  }
+}
